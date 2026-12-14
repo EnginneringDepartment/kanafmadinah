@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مشروع طريق المدينة — كنف للتطوير العقاري</title>
+<meta name="claude:search" content="عرض تقديمي سينمائي من كنف للتطوير العقاري لمشروع سكني تجاري على طريق المدينة المنورة بجدة. خلفيات متحركة من صور المشروع مع تحوّل من النهار إلى الليل، ومستكشف أدوار بنموذج كتل ثلاثي الأبعاد، وأرقام المشروع ودراسة جدوى تفاعلية ومعرض صور. يشبه مواقع إطلاق المشاريع العقارية.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14110e;--ink:#f4efe6;--mute:#b9ae9e;--teak:#8a5a34;--gold:#d9a566;--glass:rgba(20,17,14,.62);--line:rgba(244,239,230,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;font-weight:700;line-height:1.1;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.2vw,48px)}
+p{margin:0 0 1em;color:var(--mute)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#stage{position:fixed;inset:0;z-index:0;overflow:hidden;background:#0d0b09}
+.sc{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease;visibility:hidden}
+.sc.on{opacity:1;visibility:visible}
+.sc.was{visibility:visible}
+.fr{position:absolute;left:50%;top:50%;width:max(100vw,177.78vh);height:max(100vh,56.25vw);transform:translate(-50%,-50%)}
+.kb{position:absolute;inset:0;transform-origin:var(--o,50% 50%);transform:scale(var(--s0,1.04))}
+.sc.on .kb{animation:kb var(--d,28s) ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(var(--s0,1.04)) translate(0,0) rotate(0)}to{transform:scale(var(--s1,1.16)) translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg))}}
+.kb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.kb img.nt{opacity:0}
+.sc.on .kb img.nt{animation:tl 11s ease-in-out 1.2s infinite alternate}
+@keyframes tl{0%,22%{opacity:0}78%,100%{opacity:1}}
+.plot{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plot rect{fill:rgba(255,178,77,.10);stroke:#ffc46b;stroke-width:4;vector-effect:non-scaling-stroke;stroke-dasharray:3000;stroke-dashoffset:3000}
+.sc.on .plot rect{animation:draw 3s .8s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pin{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:14px;font-weight:600;padding:6px 12px;border-radius:20px;background:rgba(20,17,14,.8);border:1px solid rgba(217,165,102,.7);color:var(--ink);opacity:0}
+.pin::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:16px;background:var(--gold)}
+.sc.on .pin{animation:pin .8s ease forwards}
+.sc.on .pin:nth-of-type(2){animation-delay:1.4s}.sc.on .pin:nth-of-type(3){animation-delay:1.7s}.sc.on .pin:nth-of-type(4){animation-delay:2s}.sc.on .pin:nth-of-type(5){animation-delay:2.3s}.sc.on .pin:nth-of-type(1){animation-delay:1.1s}
+@keyframes pin{from{opacity:0;margin-top:10px}to{opacity:1;margin-top:0}}
+#fx{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(8,6,4,.55) 100%),linear-gradient(90deg,rgba(10,8,6,.55),rgba(10,8,6,0) 45%)}
+#fx::before{content:"";position:absolute;inset:-20%;background:linear-gradient(105deg,rgba(255,214,150,0) 35%,rgba(255,214,150,.16) 50%,rgba(255,214,150,0) 65%);mix-blend-mode:soft-light;animation:sweep 14s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-40%)}50%{transform:translateX(40%)}100%{transform:translateX(-40%)}}
+#fx::after{content:"";position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .6s steps(3) infinite}
+@keyframes grain{0%{transform:translate(0,0)}33%{transform:translate(-30px,20px)}66%{transform:translate(20px,-30px)}}
+#cv{position:fixed;inset:0;width:100%;height:100vh;display:block;z-index:1;opacity:0;transition:opacity 1.2s;pointer-events:none;background:radial-gradient(ellipse at 50% 60%,#3a3128 0%,#14110e 70%)}
+#cv.on{opacity:1}
+#cv.free{pointer-events:auto;z-index:4}
+#top{position:fixed;top:0;inset-inline:0;z-index:5;display:flex;align-items:center;gap:14px;padding:12px clamp(14px,3vw,32px);background:linear-gradient(rgba(10,8,6,.75),rgba(10,8,6,0))}
+#top b{font-family:"Reem Kufi";font-size:19px}
+#top span{color:var(--mute);font-size:13px}
+#top .sp{flex:1}
+.ctl{display:flex;gap:8px;flex-wrap:wrap}
+.btn{min-height:44px;padding:0 16px;border-radius:24px;border:1px solid var(--line);background:rgba(20,17,14,.6);backdrop-filter:blur(8px);font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{border-color:var(--gold)}
+.btn.on{background:var(--gold);color:#1b140c;border-color:var(--gold)}
+#dock{position:fixed;bottom:16px;left:16px;z-index:5}
+#dots{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:10px}
+#dots a{width:10px;height:10px;border-radius:50%;background:rgba(244,239,230,.35);display:block}
+#dots a.on{background:var(--gold);transform:scale(1.4)}
+@media(max-width:700px){#dots{display:none}#top span{display:none}#dock{left:8px;bottom:8px}#dock .btn{padding:0 12px;font-size:13px}.pin{font-size:12px;padding:4px 9px}}
+#load{position:fixed;inset:0;z-index:20;background:var(--bg);display:grid;place-items:center;transition:opacity 1.2s}
+#load.out{opacity:0;pointer-events:none}
+#load div{text-align:center}
+#load h1{font-size:clamp(34px,6vw,64px)}
+#bar{width:min(320px,70vw);height:2px;background:var(--line);margin:18px auto 10px}
+#bar i{display:block;height:100%;width:5%;background:var(--gold);transition:width .3s}
+#lt{font-size:13px;color:var(--mute)}
+#go{margin-top:22px;opacity:0;pointer-events:none;transition:opacity .6s}
+#go.on{opacity:1;pointer-events:auto}
+</style>
+<div id="stage">
+<div class="sc on" data-s="hero" style="--o:46% 56%;--s0:1.02;--s1:1.22;--x:-1.5%;--y:-1%;--d:30s"><div class="fr"><div class="kb"><img src="img/aerial_se.jpg" alt="" fetchpriority="high"></div></div></div>
+<div class="sc" data-s="site" style="--o:50% 50%;--s0:1.02;--s1:1.1;--r:1.2deg;--d:34s"><div class="fr"><div class="kb"><img src="img/plan_top.jpg" alt="">
+<svg class="plot" viewBox="0 0 100 100" preserveAspectRatio="none"><rect x="37.3" y="7.6" width="24.8" height="85.6"/></svg>
+<span class="pin" style="left:50%;top:48%">الأرض 28,385 م²</span>
+<span class="pin" style="left:24%;top:93%">طريق المدينة المنورة · 60 م</span>
+<span class="pin" style="left:34.5%;top:30%">شارع 23 م</span>
+<span class="pin" style="left:46%;top:6.5%">شارع 20 م</span>
+<span class="pin" style="left:75%;top:48%">أرض فضاء مجاورة</span>
+</div></div></div>
+<div class="sc" data-s="idea" style="--o:50% 52%;--s0:1;--s1:1.28;--d:26s"><div class="fr"><div class="kb"><img src="img/garden_spine.jpg" alt=""></div></div></div>
+<div class="sc" data-s="retail" style="--o:55% 55%;--s0:1.03;--s1:1.14;--x:1.5%;--d:24s"><div class="fr"><div class="kb"><img src="img/day_road.jpg" alt=""><img class="nt" src="img/dusk_road.jpg" alt=""></div></div></div>
+<div class="sc" data-s="towers" style="--o:78% 50%;--s0:1.02;--s1:1.16;--x:-2%;--d:28s"><div class="fr"><div class="kb"><img src="img/stepping_west.jpg" alt=""></div></div></div>
+<div class="sc" data-s="nums" style="--o:55% 45%;--s0:1.04;--s1:1.18;--d:30s"><div class="fr"><div class="kb"><img src="img/dusk_road.jpg" alt=""></div></div></div>
+<div class="sc" data-s="fin" style="--o:50% 48%;--s0:1.04;--s1:1.14;--r:-1deg;--d:36s"><div class="fr"><div class="kb"><img src="img/aerial_high.jpg" alt=""></div></div></div>
+<div class="sc" data-s="ident" style="--o:50% 40%;--s0:1.02;--s1:1.16;--y:1%;--d:28s"><div class="fr"><div class="kb"><img src="img/garden_above.jpg" alt=""></div></div></div>
+<div class="sc" data-s="end" style="--o:55% 45%;--s0:1.22;--s1:1.02;--d:30s"><div class="fr"><div class="kb"><img src="img/day_road.jpg" alt=""><img class="nt" src="img/dusk_road.jpg" alt="" style="opacity:1;animation:none"></div></div></div>
+</div>
+<div id="fx"></div>
+<canvas id="cv"></canvas>
+<div id="load"><div><img src="img/kanaf_light.png" alt="كنف للتطوير العقاري" style="width:min(260px,60vw);display:block;margin:0 auto 26px"><p style="margin:0 0 6px">تقدّم</p><h1>مشروع طريق المدينة</h1><p style="margin:0">مجمّع سكني تجاري · جدة</p><div id="bar"><i></i></div></div></div>
+<header id="top"><b>مشروع طريق المدينة</b><i class="sp"></i><img src="img/kanaf_light.png" alt="كنف للتطوير العقاري" style="height:40px;width:auto"></header>
+<nav id="dots" aria-label="أقسام العرض"></nav>
+<div id="dock" class="ctl">
+<button class="btn" id="bPlay" aria-label="تشغيل تلقائي">▶</button>
+<button class="btn" id="bFs" aria-label="ملء الشاشة">⛶</button>
+</div>
+
+<style>
+main{position:relative;z-index:3}
+.sec{min-height:100vh;display:flex;align-items:center;padding:90px clamp(16px,4vw,56px) 90px}
+.card{width:min(460px,100%);background:var(--glass);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px)}
+.kick{display:inline-block;font-size:13px;color:var(--gold);margin-bottom:10px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:8px}
+.facts div{border-top:1px solid var(--line);padding-top:8px}
+.facts b{display:block;font-family:"Reem Kufi";font-size:26px;color:var(--ink);line-height:1.15}
+.facts small{color:var(--mute);font-size:13px}
+#hero{align-items:flex-end;padding-bottom:120px}
+#hero h1{font-size:clamp(40px,7vw,84px);text-shadow:0 4px 30px rgba(0,0,0,.6)}#hero .kick{font-size:15px;font-weight:600;color:#f3c98f;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+#hero p{font-size:18px;color:#efe6d6;text-shadow:0 2px 14px rgba(0,0,0,.7);max-width:560px}
+.scrollhint{font-size:13px;color:var(--mute)}
+</style>
+<main>
+<section class="sec" id="hero" data-shot="hero"><div>
+<span class="kick">كنف للتطوير العقاري · طريق المدينة المنورة · جدة</span>
+<h1>حيّ حجازي معاصر<br>على أهم محاور جدة</h1>
+<p>490 وحدة سكنية و29 معرضاً تجارياً في مجمّع واحد، تحيط بممشى أخضر من النخيل، بواجهات من الرواشين الخشبية والجص الأبيض.</p>
+</div></section>
+
+<section class="sec" id="site" data-shot="site"><div class="card">
+<span class="kick">الأرض</span>
+<h2>واجهة 112 م على طريق بعرض 60 م</h2>
+<p>أرض على زاوية ثلاثة شوارع: طريق المدينة المنورة شرقاً، وشارع 23 م جنوباً، وشارع 20 م غرباً. حسب الكروكي التنظيمي: استخدام سكني تجاري متنوع، معامل بناء 6.0 دون حد أقصى لعدد الأدوار.</p>
+<div class="facts">
+<div><b>28,385 م²</b><small>مساحة الأرض بموجب التنظيم</small></div>
+<div><b>3 شوارع</b><small>60 م · 23 م · 20 م</small></div>
+<div><b>6.0</b><small>معامل البناء المسموح</small></div>
+<div><b>سكني تجاري</b><small>الاستخدام المعتمد</small></div>
+</div></div></section>
+
+<section class="sec" id="idea" data-shot="idea"><div class="card">
+<span class="kick">الفكرة</span>
+<h2>حارة تتوسطها نخلة</h2>
+<p>بدل كتلة صمّاء، يتوزع المشروع على ست مجموعات سكنية متقابلة يفصلها ممشى مركزي مظلل بالنخيل يمتد بطول الأرض، وساحات خضراء بين المجموعات. المعارض التجارية تحمي الحي من ضجيج طريق المدينة، والسكن يطل إلى الداخل على الخضرة.</p>
+<div class="facts">
+<div><b>6</b><small>مجموعات سكنية</small></div>
+<div><b>~190 م</b><small>طول الممشى الأخضر</small></div>
+</div></div></section>
+
+<section class="sec" id="retail" data-shot="retail"><div class="card">
+<span class="kick">الواجهة التجارية</span>
+<h2>29 معرضاً على طريق المدينة</h2>
+<p>مبنى تجاري من دورين (أرضي وميزانين) بطول واجهة الأرض على طريق المدينة، بواجهات زجاجية ومظلات خشبية ومواقف أمامية، وسطح مزوّد بمظلات برجولا.</p>
+<div class="facts">
+<div><b>10,317 م²</b><small>مساحات تجارية صافية</small></div>
+<div><b>6,877 م²</b><small>معارض الدور الأرضي</small></div>
+<div><b>3,440 م²</b><small>تجاري في الميزانين</small></div>
+<div><b>621</b><small>موقف سيارات</small></div>
+</div></div></section>
+
+<section class="sec" id="towers" data-shot="towers"><div class="card">
+<span class="kick">الأبراج السكنية</span>
+<h2>أرضي + ميزانين + 9 أدوار + ملحق</h2>
+<p>في المجموعتين الأقرب لطريق المدينة ترتفع الأبراج: سبعة أدوار متكررة فوق الدورين الأول والثاني، بمعدل 32 وحدة في كل دور متكرر. وتبقى المجموعات الخلفية منخفضة بسطوح وتراسات تطل على الممشى.</p>
+<div class="facts">
+<div><b>224</b><small>وحدة في الأدوار المتكررة (7 أدوار)</small></div>
+<div><b>18</b><small>وحدة في الملحق العلوي</small></div>
+</div></div></section>
+
+<style>
+#floors .card{width:min(520px,100%)}
+.fl{display:grid;gap:6px;margin:14px 0}
+.fl button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.03);text-align:start}
+.fl button.on{border-color:var(--gold);background:rgba(217,165,102,.16)}
+.fl button span{color:var(--mute);font-size:13px}
+#fd{border-top:1px solid var(--line);padding-top:12px;min-height:120px}
+#fd h3{font-size:22px}
+#fd .facts b{font-size:21px}
+@media(max-width:700px){.sec:has(>.card){align-items:flex-end;padding-top:42vh}.card{padding:18px}.card h2{font-size:26px}.fl{grid-template-columns:repeat(2,minmax(0,1fr))}.fl button{padding:6px 10px}.fl button b{font-size:14px}#fd .facts b{font-size:18px}}
+</style>
+<section class="sec" id="floors" data-shot="floors"><div class="card">
+<span class="kick">مستكشف الأدوار</span>
+<h2>12 مستوى</h2>
+<div class="fl" id="fl"></div>
+<div id="fd"></div>
+<button class="btn" id="bFree" style="margin-top:14px" aria-label="تدوير النموذج">⟲ 360°</button>
+</div></section>
+
+<style>
+#nums{display:block;padding-top:110px}
+#nums .wrap{max-width:1240px;margin:0 auto;background:var(--glass);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,48px)}
+.big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:22px 0 34px}
+.big div{border-top:2px solid var(--gold);padding-top:10px}
+.big b{display:block;font-family:"Reem Kufi";font-size:clamp(30px,4vw,50px);line-height:1.1}
+.big small{color:var(--mute)}
+@media(max-width:800px){.big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bars{display:grid;gap:9px}
+.bars div{display:grid;grid-template-columns:9em minmax(0,1fr) 4.5em;gap:12px;align-items:center;font-size:14px}
+.bars i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--gold),var(--teak));width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bars em{font-style:normal;color:var(--mute);text-align:end}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+</style>
+<section class="sec" id="nums" data-shot="nums"><div class="wrap">
+<span class="kick">المشروع بالأرقام</span>
+<h2>أكثر من 86 ألف م² من المسطحات المبنية</h2>
+<div class="big" id="big"></div>
+<div class="cols">
+<div><h3>الوحدات السكنية في كل مستوى</h3><div class="bars" id="bars"></div></div>
+<div><h3>توزيع المساحات المبنية</h3><div class="bars" id="bars2"></div></div>
+</div>
+</div></section>
+
+<style>
+#fin{display:block;padding-top:110px}
+#fin .wrap{max-width:1240px;margin:0 auto;background:rgba(20,17,14,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,48px)}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:22px 0 30px}
+.kpi div{border-top:2px solid var(--line);padding-top:10px}
+.kpi div.hi{border-color:var(--gold)}
+.kpi b{display:block;font-family:"Reem Kufi";font-size:clamp(26px,3.4vw,42px);line-height:1.1}
+.kpi .hi b{color:var(--gold)}
+.kpi small{color:var(--mute)}
+@media(max-width:800px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fin2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-bottom:34px}
+@media(max-width:800px){.fin2{grid-template-columns:minmax(0,1fr)}}
+.rows{display:grid;gap:10px}
+.rows div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:15px}
+.rows i{grid-column:1/-1;display:block;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--gold),var(--teak));transition:width .8s}
+.rows em{font-style:normal;color:var(--mute);font-size:13px}
+.rows .tot{border-top:1px solid var(--line);padding-top:10px;font-weight:600}
+table.ft{width:100%;min-width:600px;border-collapse:collapse;font-size:14px}
+.ft th,.ft td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:start}
+.ft th{color:var(--mute);font-weight:400;font-size:13px}
+.ft td.n,.ft th.n{text-align:end;font-variant-numeric:tabular-nums}
+.ft tfoot td{font-weight:600;border-bottom:0}
+.own{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:linear-gradient(120deg,rgba(217,165,102,.18),rgba(138,90,52,.08));border:1px solid rgba(217,165,102,.45);border-radius:18px;padding:clamp(18px,3vw,32px);margin-bottom:34px}
+@media(max-width:800px){.own{grid-template-columns:minmax(0,1fr)}}
+.own .vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;text-align:center}
+.own .vs b{display:block;font-family:"Reem Kufi";font-size:clamp(26px,3.6vw,40px)}
+.own .vs .to b{color:var(--gold)}
+.own .vs span{font-size:28px;color:var(--gold)}
+.sens{overflow-x:auto}
+.sens table{border-collapse:separate;border-spacing:4px;font-size:14px;min-width:520px;width:100%}
+.sens td,.sens th{padding:10px 6px;text-align:center;border-radius:6px;font-variant-numeric:tabular-nums}
+.sens th{color:var(--mute);font-weight:400;font-size:13px}
+.sens td.c{outline:2px solid var(--gold)}
+.ind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:34px}
+@media(max-width:800px){.ind{grid-template-columns:minmax(0,1fr)}}
+.ind div{background:rgba(255,255,255,.04);border-radius:14px;padding:16px}
+.ind b{display:block;font-family:"Reem Kufi";font-size:26px}
+.ind small{color:var(--mute)}
+details.asm{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:24px}
+details.asm summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.inp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;padding:8px 0 16px}
+@media(max-width:800px){.inp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.inp label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.inp input{font:16px "IBM Plex Sans Arabic";min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font-variant-numeric:tabular-nums}
+.inp input:focus{border-color:var(--gold);outline:none}
+.fnote{font-size:13px;color:var(--mute);line-height:1.7}
+.fnote b{color:var(--ink)}
+#fin h3{margin-top:0}
+</style>
+<section class="sec" id="fin" data-shot="fin"><div class="wrap">
+<span class="kick">دراسة الجدوى المبدئية</span>
+<h2 id="fH">صافي ربح متوقع</h2>
+<p id="fSub">على أساس مسطحات التصميم المعماري للمشروع، مع بدروم بمساحة 10,000 م².</p>
+<div class="kpi" id="kpi"></div>
+
+<div class="own">
+<div><span class="kick">قيمة الأرض داخل المشروع</span><h3 style="font-size:clamp(22px,2.6vw,30px)">أرضك تصبح أغلى بالتطوير</h3>
+<p style="margin:0" id="ownP"></p></div>
+<div class="vs"><div><small>سعر المتر اليوم</small><b id="oA">7,000</b><small>ريال / م²</small></div><span>←</span><div class="to"><small>سعر المتر بعد التطوير</small><b id="oB"></b><small>ريال / م²</small></div></div>
+</div>
+
+<div class="fin2">
+<div><h3>التكاليف</h3><div class="rows" id="costR"></div></div>
+<div><h3>الإيرادات</h3><div class="rows" id="revR"></div></div>
+</div>
+
+<div class="ind" id="ind"></div>
+
+<h3>المسطحات المعتمدة في الدراسة</h3>
+<div class="sens" style="margin-bottom:12px"><table class="ft" id="areaT"></table></div>
+
+
+<h3>حساسية صافي الربح (مليون ريال)</h3>
+<div class="sens" style="margin-bottom:34px"><table id="sensT"></table></div>
+
+<details class="asm"><summary>الافتراضات</summary>
+<div class="inp" id="inp"></div>
+<button class="btn" id="fReset" style="margin-bottom:14px">استرجاع القيم الأصلية</button>
+</details>
+<p class="fnote">لا تشمل الأرقام تكلفة التمويل، وضريبة التصرفات العقارية، وعمولات التسويق والبيع.</p>
+</div></section>
+<style>
+#ident .card{width:min(460px,100%)}
+#ident{gap:clamp(16px,3vw,40px);flex-wrap:wrap}
+#ident figure{flex:1 1 380px;margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);max-height:78vh}
+#ident img{width:100%;height:100%;object-fit:cover;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:13px}
+</style>
+<section class="sec" id="ident" data-shot="ident"><div class="card">
+<span class="kick">الهوية المعمارية</span>
+<h2>روح جدة التاريخية بلغة اليوم</h2>
+<p>رواشين خشبية بارزة تمنح الخصوصية وتكسر الشمس، جدران جصية بيضاء، شُرَف مسننة تتوّج الأسطح، ونخيل يرافق كل ممر. هوية تميّز المشروع على طريق المدينة وترفع قيمته.</p>
+<div class="chips"><span>رواشين خشبية</span><span>جص أبيض</span><span>شُرَف مسننة</span><span>ممرات نخيل</span><span>تراسات علوية</span></div>
+</div><figure><img src="img/roshan_detail.jpg" alt="تفصيل الرواشين الخشبية على واجهة البرج" loading="lazy"></figure></section>
+
+<style>
+#units{background:var(--bg);display:block}
+#units .in{max-width:1240px;margin:0 auto}
+#units figure{margin:18px 0 0;border-radius:16px;overflow:hidden;background:#fff}
+#units figure img{width:100%;display:block}
+.rooms{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.rooms span{background:rgba(217,165,102,.14);border-radius:8px;padding:6px 12px;font-size:14px}
+</style>
+<section class="sec" id="units" data-shot="units"><div class="in">
+<span class="kick">التخطيط الداخلي</span>
+<h2>متوسط 118 م² للوحدة السكنية</h2>
+<p>الدور المتكرر يضم 32 وحدة موزعة على جناحين لكل برج حول بيت درج ومصاعد مركزية. وتضم الوحدة النموذجية:</p>
+<div class="rooms"><span>صالة معيشة</span><span>جلسة</span><span>غرفة نوم رئيسية</span><span>غرفة نوم</span><span>مطبخ</span><span>دورتا مياه</span><span>طعام ودورة ضيوف في بعض النماذج</span></div>
+<figure><img src="img/plan_typical.jpg" alt="مخطط الدور المتكرر من الفكرة الأولية" loading="lazy"></figure>
+</div></section>
+
+<style>
+#gal{background:var(--bg);display:block}
+#gal .in{max-width:1400px;margin:0 auto}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.rail button{flex:0 0 min(78vw,760px);scroll-snap-align:center;border:0;padding:0;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.rail img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.rail button:hover img{transform:scale(1.04)}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin-bottom:12px}
+#lbx{position:fixed;inset:0;z-index:30;background:rgba(5,4,3,.94);display:none;place-items:center}
+#lbx.on{display:grid}
+#lbx img{max-width:96vw;max-height:88vh;border-radius:8px}
+#lbx .btn{position:absolute;top:16px}
+</style>
+<section class="sec" id="gal" data-shot="gal"><div class="in">
+<span class="kick">صور المشروع</span>
+<h2>كيف سيبدو المشروع</h2>
+<div class="gnav"><button class="btn" id="gp" aria-label="السابق">→</button><button class="btn" id="gn" aria-label="التالي">←</button></div>
+<div class="rail" id="rail"></div>
+</div></section>
+<div id="lbx" role="dialog" aria-label="عرض الصورة"><button class="btn" id="lbc" style="left:16px" aria-label="إغلاق">✕</button><img id="lbi" alt=""></div>
+
+<style>
+#end{align-items:flex-end;padding-bottom:130px}
+#end .card{width:min(560px,100%)}
+.steps{display:grid;gap:10px;margin-top:8px}
+.steps div{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.steps b{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:600}
+.steps p{margin:4px 0 0}
+</style>
+<section class="sec" id="end" data-shot="end"><div class="card">
+<img src="img/kanaf_light.png" alt="كنف للتطوير العقاري" style="width:min(200px,50vw);display:block;margin-bottom:18px">
+<span class="kick">الخطوة التالية</span>
+<h2>من الفكرة إلى الرخصة</h2>
+<div class="steps">
+<div><b>1</b><p>اعتماد الفكرة والتوزيع العام للمشروع.</p></div>
+<div><b>2</b><p>استكمال التصاميم التفصيلية مع البدروم، وتنسيق اشتراطات المواقف مع الأمانة.</p></div>
+<div><b>3</b><p>تقديم طلب رخصة البناء والبدء في التنفيذ.</p></div>
+</div></div></section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const f=n=>Math.round(n).toLocaleString('en-US');
+const LV=[
+ {k:'R',n:'الملحق العلوي',u:'سكني',units:18,res:1876.16,oth:385.04,tot:2261.20},
+ {k:'T',n:'الأدوار المتكررة (7)',u:'سكني',units:224,res:27436.78,oth:3497.20,tot:30933.98,note:'32 وحدة في كل دور'},
+ {k:'2',n:'الدور الثاني',u:'سكني',units:68,res:7671.86,oth:1270.16,tot:8942.02,pct:31.50},
+ {k:'1',n:'الدور الأول',u:'سكني',units:96,res:11758.62,oth:1498.80,tot:13257.42,pct:46.70},
+ {k:'M',n:'الميزانين',u:'سكني + تجاري',units:84,res:9304.11,com:3439.70,oth:1267.56,tot:14011.37,pct:49.36},
+ {k:'G',n:'الدور الأرضي',u:'تجاري + مواقف',shops:29,com:6877.40,park:9718.56,lobby:853.20,tot:17449.16,pct:61.47}
+];
+/* loader: wait for the first picture */
+const bar=$('#bar i');
+let isReady=false;const imgs=[...document.querySelectorAll('#stage img')];let done=0;
+const prog=()=>{done++;bar.style.width=Math.min(100,10+done/imgs.length*90)+'%';if(done>=2)ready()};
+imgs.forEach(i=>i.complete?prog():(i.onload=i.onerror=prog));
+function ready(){if(isReady)return;isReady=true;setTimeout(start,500)}
+function start(){$('#load').classList.add('out');window.scrollTo(0,0)}
+setTimeout(ready,6000);
+/* scenes */
+const scenes={};document.querySelectorAll('.sc').forEach(e=>scenes[e.dataset.s]=e);
+const MAP={hero:'hero',site:'site',idea:'idea',retail:'retail',towers:'towers',floors:null,nums:'nums',fin:'fin',ident:'ident',units:'ident',gal:'hero',end:'end'};
+let cur='hero',curSec='hero';
+function scene(sec){curSec=sec;const k=MAP[sec];const cv=$('#cv');
+ if(k&&k!==cur){const old=scenes[cur];if(old){old.classList.remove('on');old.classList.add('was');setTimeout(()=>old.classList.remove('was'),1900)}const n=scenes[k];const kb=n.querySelector('.kb');kb.style.animation='none';kb.offsetWidth;kb.style.animation='';n.classList.add('on');cur=k}
+ cv.classList.toggle('on',sec==='floors');window.M3&&M3.show(sec==='floors');if(sec!=='floors')free(false)}
+const secs=[...document.querySelectorAll('.sec')];
+const dots=$('#dots');secs.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.setAttribute('aria-label',s.querySelector('h1,h2')?.textContent||s.id);dots.append(a)});
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const id=e.target.dataset.shot;if(id!==curSec)scene(id);dots.querySelectorAll('a').forEach((a,i)=>a.classList.toggle('on',secs[i]===e.target));if(id==='nums')fillBars()}},{rootMargin:'-50% 0px -50% 0px',threshold:0});
+secs.forEach(s=>io.observe(s));
+// floors
+const fl=$('#fl'),fd=$('#fd');
+fl.innerHTML=[{k:null,n:'كامل المشروع',sub:'490 وحدة · 29 معرضاً'},...LV.map(l=>({k:l.k,n:l.n,sub:l.units?l.units+' وحدة':l.shops+' معرضاً'}))].map(l=>`<button data-k="${l.k??''}"><b>${l.n}</b><span>${l.sub}</span></button>`).join('');
+function showFloor(k){window.M3&&M3.select(k||null);fl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',(b.dataset.k||null)===(k||null)));
+ const l=LV.find(x=>x.k===k);
+ if(!l){fd.innerHTML=`<h3>كامل المشروع</h3><div class="facts"><div><b>86,855 م²</b><small>إجمالي المسطحات</small></div><div><b>490</b><small>وحدة سكنية</small></div><div><b>58,048 م²</b><small>صافي السكني</small></div><div><b>10,317 م²</b><small>صافي التجاري</small></div></div>`;return}
+ const rows=[[l.u,'الاستخدام'],l.units?[l.units,'وحدة سكنية'+(l.note?' · '+l.note:'')]:null,l.shops?[l.shops,'معرضاً تجارياً']:null,l.res?[f(l.res)+' م²','سكني صافي']:null,l.com?[f(l.com)+' م²','تجاري صافي']:null,l.park?[f(l.park)+' م²','مواقف السيارات']:null,[f(l.tot)+' م²','المساحة الكلية'],l.pct?[l.pct+'٪','نسبة البناء']:null].filter(Boolean);
+ fd.innerHTML=`<h3>${l.n}</h3><div class="facts">${rows.map(r=>`<div><b>${r[0]}</b><small>${r[1]}</small></div>`).join('')}</div>`}
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showFloor(b.dataset.k||null)});showFloor(null);
+// numbers
+const BIG=[[490,'وحدة سكنية'],[29,'معرضاً تجارياً'],[86855,'م² مسطحات مبنية'],[621,'موقف سيارات'],[58048,'م² صافي سكني'],[10317,'م² صافي تجاري'],[118,'م² متوسط الوحدة'],[12,'مستوى']];
+$('#big').innerHTML=BIG.map(([n,t])=>`<div><b data-n="${n}">0</b><small>${t}</small></div>`).join('');
+const U=[['الميزانين',84],['الدور الأول',96],['الدور الثاني',68],['كل دور متكرر',32],['الأدوار المتكررة (7)',224],['الملحق العلوي',18]];
+$('#bars').innerHTML=U.map(([n,v])=>`<div><span>${n}</span><i data-w="${v/224*100}"></i><em>${v}</em></div>`).join('');
+const A=[['الأرضي',17449],['الميزانين',14011],['الأول',13257],['الثاني',8942],['المتكررة (7)',30934],['الملحق',2261]];
+$('#bars2').innerHTML=A.map(([n,v])=>`<div><span>${n}</span><i data-w="${v/30934*100}"></i><em>${f(v)}</em></div>`).join('');
+let filled=false;function fillBars(){if(filled)return;filled=true;document.querySelectorAll('#nums i[data-w]').forEach(i=>i.style.width=i.dataset.w+'%');document.querySelectorAll('#big b').forEach(b=>{const n=+b.dataset.n,t0=performance.now();const tick=()=>{const k=Math.min(1,(performance.now()-t0)/1800),e=1-Math.pow(1-k,3);b.textContent=f(n*e);if(k<1)requestAnimationFrame(tick)};tick()})}
+// ---------- feasibility ----------
+{const A={comG:17449.16,comM:3439.70,resM:9304.11+1267.56,r1:13257.42,r2:8942.02,rT:30933.98,rR:2261.20,netRes:58047.53,netCom:10317.10};
+ const D0={land:28385,lp:7000,cr:1600,rr:1500,br:1300,ba:10000,fee:10,soft:2500000,sr:5500,sc:13000};
+ const FL=[['land','مساحة الأرض (م²)'],['lp','سعر متر الأرض (ريال)'],['cr','تطوير المتر التجاري'],['rr','تطوير المتر السكني'],['br','تطوير متر البدروم'],['ba','مساحة البدروم (م²)'],['fee','أتعاب المطور (٪)'],['soft','التكاليف غير المباشرة (ريال)'],['sr','بيع المتر السكني'],['sc','بيع المتر التجاري']];
+ let D={...D0};
+ const mm=n=>(n/1e6).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
+ const pc=n=>(n*100).toFixed(1)+'٪';
+ function calc(d,kc=1,ks=1){const comA=A.comG+A.comM,resA=A.resM+A.r1+A.r2+A.rT+A.rR;const hcC=comA*d.cr*kc,hcR=resA*d.rr*kc,hcB=d.ba*d.br*kc,hc=hcC+hcR+hcB,fee=hc*d.fee/100,land=d.land*d.lp,cost=land+hc+fee+d.soft;const rvR=A.netRes*d.sr*ks,rvC=A.netCom*d.sc*ks,rev=rvR+rvC;return{comA,resA,hcC,hcR,hcB,hc,fee,land,cost,rvR,rvC,rev,p:rev-cost}}
+ const inp=$('#inp');inp.innerHTML=FL.map(([k,t])=>`<label>${t}<input id="i_${k}" type="number" inputmode="decimal" value="${D0[k]}"></label>`).join('');
+ function rowH(list,tot){return list.map(([t,v,s])=>`<div><span>${t}${s?` <em>${s}</em>`:''}</span><b>${mm(v)} م.ر</b><i style="width:${(v/tot*100).toFixed(1)}%"></i></div>`).join('')}
+ function draw(){const r=calc(D);
+  $('#fH').textContent=r.p>=0?`صافي ربح متوقع ${mm(r.p)} مليون ريال`:`خسارة متوقعة ${mm(-r.p)} مليون ريال`;
+  $('#kpi').innerHTML=[[mm(r.rev),'مليون ريال إجمالي المبيعات'],[mm(r.cost),'مليون ريال إجمالي التكاليف'],[mm(r.p),'مليون ريال صافي الربح',1],[pc(r.p/r.cost),'العائد على التكلفة',1]].map(([v,t,h])=>`<div class="${h?'hi':''}"><b>${v}</b><small>${t}</small></div>`).join('');
+  $('#costR').innerHTML=rowH([['قيمة الأرض',r.land,`${f(D.land)} م² × ${f(D.lp)}`],['تطوير السكني',r.hcR,`${f(r.resA)} م² × ${f(D.rr)}`],['تطوير التجاري',r.hcC,`${f(r.comA)} م² × ${f(D.cr)}`],['تطوير البدروم',r.hcB,`${f(D.ba)} م² × ${f(D.br)}`],['أتعاب المطور',r.fee,`${D.fee}٪ من تكلفة التطوير`],['تكاليف غير مباشرة',D.soft,'تصاميم، رخص، عدادات']],r.cost)+`<div class="tot"><span>إجمالي التكاليف</span><b>${mm(r.cost)} م.ر</b></div>`;
+  $('#revR').innerHTML=rowH([['بيع السكني',r.rvR,`${f(A.netRes)} م² × ${f(D.sr)}`],['بيع التجاري',r.rvC,`${f(A.netCom)} م² × ${f(D.sc)}`]],r.rev)+`<div class="tot"><span>إجمالي المبيعات</span><b>${mm(r.rev)} م.ر</b></div><div><span>هامش الربح من المبيعات</span><b>${pc(r.p/r.rev)}</b></div>`;
+  const sh=r.land/r.cost,own=r.land+sh*r.p;
+  $('#oA').textContent=f(D.lp);$('#oB').textContent=f(own/D.land);
+  $('#ownP').textContent=`سيناريو: تدخل الأرض في المشروع كحصة عينية بقيمتها السوقية (${mm(r.land)} مليون ريال = ${pc(sh)} من تكلفة المشروع)، ويوزَّع الربح حسب نسبة المساهمة. حصة الأرض من الربح ≈ ${mm(sh*r.p)} مليون ريال، فتصبح قيمتها الإجمالية ≈ ${mm(own)} مليون ريال.`;
+  const sell=A.netRes+A.netCom;
+  $('#ind').innerHTML=[[f(r.cost/sell)+' ريال','تكلفة المتر القابل للبيع (شاملة الأرض)'],[f((r.cost-r.rvC)/A.netRes)+' ريال','سعر التعادل للمتر السكني (مع ثبات التجاري)'],[pc(r.cost/r.rev),'نسبة المبيعات اللازمة لتغطية التكاليف']].map(([v,t])=>`<div><b>${v}</b><small>${t}</small></div>`).join('');
+  const AR=[['الدور الأرضي (معارض + مواقف + بهو)',A.comG,'تجاري',D.cr],['الميزانين — تجاري',A.comM,'تجاري',D.cr],['الميزانين — سكني وخدمات',A.resM,'سكني',D.rr],['الدور الأول',A.r1,'سكني',D.rr],['الدور الثاني',A.r2,'سكني',D.rr],['الأدوار المتكررة (7)',A.rT,'سكني',D.rr],['الملحق العلوي',A.rR,'سكني',D.rr],['البدروم',D.ba,'بدروم',D.br]];
+  const tA=AR.reduce((s,a)=>s+a[1],0);
+  $('#areaT').innerHTML=`<thead><tr><th>المستوى</th><th>الفئة</th><th class="n">المساحة م²</th><th class="n">ريال/م²</th><th class="n">التكلفة م.ر</th></tr></thead><tbody>${AR.map(a=>`<tr><td>${a[0]}</td><td>${a[2]}</td><td class="n">${f(a[1])}</td><td class="n">${f(a[3])}</td><td class="n">${mm(a[1]*a[3])}</td></tr>`).join('')}</tbody><tfoot><tr><td>الإجمالي</td><td></td><td class="n">${f(tA)}</td><td></td><td class="n">${mm(r.hc)}</td></tr></tfoot>`;
+  const SP=[-.15,-.1,-.05,0,.05,.1],SC=[-.1,0,.1,.2];
+  $('#sensT').innerHTML=`<tr><th></th>${SP.map(s=>`<th>البيع ${s>0?'+':''}${Math.round(s*100)}٪</th>`).join('')}</tr>`+SC.map(c=>`<tr><th>التكلفة ${c>0?'+':''}${Math.round(c*100)}٪</th>${SP.map(s=>{const p=calc(D,1+c,1+s).p,m=calc(D,1+c,1+s).cost,k=Math.max(-1,Math.min(1,p/m/.35));const bg=k>=0?`rgba(217,165,102,${.12+k*.6})`:`rgba(190,70,55,${.2-k*.5})`;return`<td class="${!s&&!c?'c':''}" style="background:${bg}">${mm(p)}</td>`}).join('')}</tr>`).join('');
+ }
+ inp.addEventListener('input',e=>{const k=e.target.id.slice(2);const v=parseFloat(e.target.value);if(isFinite(v)){D[k]=v;draw()}});
+ $('#fReset').onclick=()=>{D={...D0};for(const k in D0)$('#i_'+k).value=D0[k];draw()};
+ draw();}
+// gallery
+const G=[['aerial_se','منظر جوي من طريق المدينة'],['dusk_road','الواجهة التجارية وقت الغروب'],['road_drone','الواجهة من الشارع الجانبي'],['garden_spine','الممشى الأخضر'],['garden_above','الممشى من الأعلى'],['stepping_west','تدرّج الكتل والتراسات'],['aerial_high','منظر جوي عام'],['plan_top','الموقع من الأعلى'],['roshan_detail','تفصيل الرواشين'],['plan_ground','مخطط الدور الأرضي']];
+const rail=$('#rail');rail.innerHTML=G.map(([s,t])=>`<button aria-label="${t}"><img src="img/${s}.jpg" alt="${t}" loading="lazy"></button>`).join('');
+const go=d=>{const w=rail.querySelector('button').offsetWidth+16;rail.scrollBy({left:d*w*-1,behavior:'smooth'})};
+$('#gn').onclick=()=>go(1);$('#gp').onclick=()=>go(-1);
+rail.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#lbi').src=b.querySelector('img').src;$('#lbx').classList.add('on')});
+$('#lbc').onclick=()=>$('#lbx').classList.remove('on');$('#lbx').addEventListener('click',e=>{if(e.target.id==='lbx')$('#lbx').classList.remove('on')});
+// controls
+function free(on){$('#cv').classList.toggle('free',on);$('#bFree').classList.toggle('on',on);window.M3&&M3.free(on)}
+$('#bFree').onclick=()=>free(!$('#cv').classList.contains('free'));
+$('#bFs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
+let play=null;const bP=$('#bPlay');
+function stopPlay(){clearInterval(play);play=null;bP.textContent='▶';bP.classList.remove('on')}
+function next(d=1){const i=secs.findIndex(s=>s.dataset.shot===curSec);const j=Math.max(0,Math.min(secs.length-1,i+d));secs[j].scrollIntoView({behavior:'smooth'});return j}
+bP.onclick=()=>{if(play){stopPlay();return}bP.textContent='❚❚';bP.classList.add('on');play=setInterval(()=>{if(next(1)===secs.length-1)setTimeout(stopPlay,100)},10000)};
+addEventListener('keydown',e=>{if($('#lbx').classList.contains('on')){if(e.key==='Escape')$('#lbx').classList.remove('on');return}if(e.target.tagName==='INPUT')return;if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();next(1)}if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();next(-1)}if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&curSec==='gal')go(e.key==='ArrowLeft'?1:-1)});
+addEventListener('wheel',()=>{if(play)stopPlay()},{passive:true});addEventListener('touchstart',()=>{if(play)stopPlay()},{passive:true});
+window.__ui={scene};
+}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+{
+/* Architectural massing model (white maquette) for the floor explorer */
+const cv=document.getElementById('cv');const mob=matchMedia('(max-width:800px)').matches;
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));R.setSize(innerWidth,innerHeight);R.setClearColor(0,0);
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,innerWidth/innerHeight,1,4000);const fo=()=>{cam.filmOffset=innerWidth>900?6:0;cam.updateProjectionMatrix()};fo();
+S.add(new THREE.HemisphereLight(0xfff6ea,0x4a3f35,1.1));
+const sun=new THREE.DirectionalLight(0xfff0dc,2.4);sun.position.set(-160,230,210);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-170,right:170,top:170,bottom:-170,near:10,far:800});sun.shadow.bias=-.0003;sun.shadow.normalBias=.3;S.add(sun);
+const fill=new THREE.DirectionalLight(0xd8c4a8,.6);fill.position.set(200,80,-150);S.add(fill);
+const sx=x=>x-25,sy=y=>y-125,MX=x=>51.3-x;
+const rect=(x0,x1,y0,y1)=>[[x0,y0],[x1,y0],[x1,y1],[x0,y1]];
+const mirP=p=>p.map(([x,y])=>[MX(x),y]).reverse();
+const area=p=>{let a=0;for(let i=0;i<p.length;i++){const[q,r]=p[i],[s,t]=p[(i+1)%p.length];a+=q*t-s*r}return a/2};
+const ccw=p=>area(p)<0?p.slice().reverse():p;
+const both=p=>[p,mirP(p)];
+function extrude(poly,h){const g=new THREE.ExtrudeGeometry(new THREE.Shape(poly.map(([x,y])=>new THREE.Vector2(sx(x),sy(y)))),{depth:h,bevelEnabled:false});g.rotateX(-Math.PI/2);return g}
+const F=3.3,GH=5;const levels=[];
+const mk=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.88,...o});
+function level(key,base,idx){const g=new THREE.Group();g.position.y=base;S.add(g);const L={key,base,idx,g,mats:[]};L.white=mk(0xf3efe8);L.glass=mk(0x3b4046,{roughness:.35,metalness:.2});L.wood=mk(0x8a5a34,{roughness:.75});L.mats.push(L.white,L.glass,L.wood);levels.push(L);return L}
+function mass(L,poly,h,top=true){poly=ccw(poly);const m=new THREE.Mesh(extrude(poly,h),L.white);m.castShadow=m.receiveShadow=true;L.g.add(m);if(top)(L.tops=L.tops||[]).push({poly,h});return poly}
+function edges(poly){return poly.map((a,i)=>{const b=poly[(i+1)%poly.length];const ax=sx(a[0]),az=-sy(a[1]),dx=sx(b[0])-ax,dz=-sy(b[1])-az,len=Math.hypot(dx,dz);return{ax,az,dx:dx/len,dz:dz/len,len,ang:Math.atan2(-dz/len,dx/len)}})}
+const D=new THREE.Object3D();
+function inst(L,geo,mat,list){if(!list.length)return;const im=new THREE.InstancedMesh(geo,mat,list.length);list.forEach((d,i)=>{D.position.set(d[0],d[1],d[2]);D.rotation.set(0,d[3]||0,0);D.scale.set(d[4]||1,d[5]||1,d[6]||1);D.updateMatrix();im.setMatrixAt(i,D.matrix)});im.castShadow=im.receiveShadow=true;L.g.add(im)}
+const mer=new THREE.BoxGeometry(.55,.9,.32);mer.translate(0,.45,0);
+const unit=new THREE.BoxGeometry(1,1,1);unit.translate(0,.5,0);
+function crown(L){const a=[],w=[];for(const t of L.tops||[])for(const e of edges(t.poly)){const nx=e.dz,nz=-e.dx,n=Math.floor(e.len/1.15);for(let i=0;i<=n;i++){const d=i*e.len/n;a.push([e.ax+e.dx*d+nx*.16,t.h+.55,e.az+e.dz*d+nz*.16,e.ang])}w.push([e.ax+e.dx*e.len/2+nx*.12,t.h,e.az+e.dz*e.len/2+nz*.12,e.ang,e.len,.6,.24])}inst(L,mer,L.white,a);inst(L,unit,L.white,w)}
+const rosh=new THREE.BoxGeometry(2.3,2.6,.7);rosh.translate(0,1.35,.35);
+function rawasheen(L,poly,step=6.6){const list=[];for(const e of edges(poly)){const n=Math.floor((e.len-4.4)/step);if(n<1)continue;const pad=(e.len-n*step)/2;for(let i=0;i<=n;i++){const d=pad+i*step;list.push([e.ax+e.dx*d,.25,e.az+e.dz*d,e.ang])}}inst(L,rosh,L.wood,list)}
+// geometry from the DXF site plan + typical floor plan
+const towerL=[[-29.7,54.5],[19.9,54.5],[19.9,75.3],[-14.5,75.3],[-14.5,92.0],[19.9,92.0],[19.9,104.1],[-29.7,104.1]];
+const lowE=(y0,a,b,y1)=>[[-29.7,y0],[19.9,y0],[19.9,a],[-11.7,a],[-11.7,b],[19.9,b],[19.9,y1],[-29.7,y1]];
+const C2=lowE(119.5,140,148.8,169.1),C3=lowE(186.9,207.3,216.1,236.5);
+const blocks=[rect(-14.5,19.9,128.8,140),rect(-14.5,19.9,148.8,169.1),rect(-14.5,19.9,186.9,207.3),rect(-14.5,19.9,216.1,227.3)];
+const cores=[rect(-6.8,-2.8,125.5,133),rect(-6.8,-2.8,155.8,163.2),rect(-6.8,-2.8,192.8,200.3),rect(-6.8,-2.8,223.1,230.6)];
+const podium=rect(-29.7,81,14.1,47.1);
+const clusters=[rect(-29.7,19.9,54.5,104.1),rect(-29.7,19.9,119.5,169.1),rect(-29.7,19.9,186.9,236.5)];
+const links=[rect(-29.7,-11.7,104.1,119.5),rect(-29.7,-11.7,169.1,186.9)];
+let b=0;
+const LG=level('G',0,0);mass(LG,podium,GH,false);for(const c of clusters)for(const p of both(c))mass(LG,p,GH,false);for(const l of links)mass(LG,l,GH,false);
+{const gl=new THREE.Mesh(new THREE.BoxGeometry(108,3.2,.3),LG.glass);gl.position.set(sx(25.65),.4+1.6,-sy(14.1)+.1);LG.g.add(gl);const cn=new THREE.Mesh(new THREE.BoxGeometry(110.7,.35,3.2),LG.wood);cn.position.set(sx(25.65),3.9,-sy(14.1)+1.6);cn.castShadow=true;LG.g.add(cn)}
+b=GH;const LM=level('M',b,1);mass(LM,podium,F);for(const p of both(towerL))mass(LM,p,F,false);for(const c of[C2,C3])for(const p of both(c))mass(LM,p,F,false);for(const l of links)mass(LM,l,F);
+{const posts=[],sl=[];for(let i=0;i<6;i++){const x0=sx(-22+i*17),z0=-sy(36),w=12,d=8;for(const[a,c]of[[0,0],[w,0],[0,-d],[w,-d]])posts.push([x0+a,F,z0+c,0,.25,2.8,.25]);for(let k=0;k<=16;k++)sl.push([x0+k*w/16,F+2.8,z0-d/2,0,.14,.22,d+.6])}inst(LM,unit,LM.wood,posts);inst(LM,unit,LM.wood,sl)}
+b+=F;const L1=level('1',b,2);for(const p of both(towerL)){mass(L1,p,F,false);rawasheen(L1,ccw(p))}for(const c of[C2,C3])for(const p of both(c))rawasheen(L1,mass(L1,p,F),8);
+b+=F;const L2=level('2',b,3);for(const p of both(towerL)){mass(L2,p,F,false);rawasheen(L2,ccw(p))}for(const k of blocks)for(const p of both(k))rawasheen(L2,mass(L2,p,F),7);
+b+=F;const LRl=level('R',b,3.6);for(const k of cores)for(const p of both(k))mass(LRl,p,3.2);
+for(let i=0;i<7;i++){const L=level('T',b,4+i);for(const p of both(towerL)){mass(L,p,F,i==6);rawasheen(L,ccw(p))}b+=F}
+const LR=level('R',b,11);for(const p of both(rect(-10,14,58,71)))mass(LR,p,F);for(const p of both(rect(-27,-17,80,100)))mass(LR,p,F);
+levels.forEach(crown);
+// base plinth, streets, spine landscape (static)
+const base=new THREE.Mesh(new THREE.BoxGeometry(200,3,320),mk(0x2b2520,{roughness:1}));base.position.set(0,-1.55,20);base.receiveShadow=true;S.add(base);
+const pl=new THREE.Mesh(new THREE.BoxGeometry(121,.3,236),mk(0xd9d1c3));pl.position.set(sx(24.7),-.1,-sy(124.9));pl.receiveShadow=true;S.add(pl);
+const road=mk(0x4a423a,{roughness:1});for(const[w,d,x,z]of[[200,40,0,160],[23,236,-72.5,0],[200,20,0,-128]]){const r=new THREE.Mesh(new THREE.BoxGeometry(w,.2,d),road);r.position.set(x,-.15,z);r.receiveShadow=true;S.add(r)}
+const spX=sx(25.65);const green=mk(0x7d8f5e,{roughness:1});
+for(const[y0,y1]of[[104.1,119.5],[169.1,186.9]])for(let i=0;i<5;i++){const l=new THREE.Mesh(new THREE.BoxGeometry(12,.4,9),green);l.position.set(sx(-8+i*17.6),.2,-sy((y0+y1)/2));l.receiveShadow=true;S.add(l)}
+{const tr=[];for(let y=52;y<236;y+=7.5)for(const s of[-1,1])tr.push([spX+s*4.2,-sy(y)]);for(let x=-58;x<62;x+=10)tr.push([x,130.5]);for(let x=-90;x<100;x+=14)tr.push([x,160]);
+ const tg=new THREE.CylinderGeometry(.18,.26,8,6);tg.translate(0,4,0);const cg=new THREE.SphereGeometry(2.4,10,6);cg.scale(1,.55,1);cg.translate(0,8.4,0);
+ const T=new THREE.InstancedMesh(tg,mk(0x9a8a76),tr.length),C=new THREE.InstancedMesh(cg,green,tr.length);tr.forEach((p,i)=>{D.position.set(p[0],0,p[1]);D.rotation.set(0,0,0);D.scale.set(1,1,1);D.updateMatrix();T.setMatrixAt(i,D.matrix);C.setMatrixAt(i,D.matrix)});T.castShadow=C.castShadow=true;S.add(T,C)}
+// state
+const st={on:false,free:false,sel:null,ex:0,t:0,build:-1};
+const ctr=new OrbitControls(cam,cv);ctr.enabled=false;ctr.enableDamping=true;ctr.maxPolarAngle=1.45;ctr.minDistance=80;ctr.maxDistance=900;ctr.target.set(0,26,10);
+levels.forEach(L=>L.g.scale.y=.001);
+function applySel(){for(const L of levels){const on=!st.sel||L.key===st.sel;for(const m of L.mats){m.transparent=!on;m.opacity=on?1:.1;m.depthWrite=on;if(m.userData.c==null)m.userData.c=m.color.getHex();m.color.setHex(st.sel&&on&&m===L.white?0xf2cf98:m.userData.c)}}}
+let raf=0,last=performance.now();
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;st.t+=dt;
+ const bt=st.build<0?99:(now/1000-st.build);levels.forEach(L=>{const s=Math.min(1,Math.max(0,(bt-L.idx*.28)/.55));L.g.scale.y=Math.max(.001,1-Math.pow(1-s,3))});
+ const exT=bt>3.6?1:0;st.ex+=(exT-st.ex)*(1-Math.exp(-dt*2));levels.forEach(L=>L.g.position.y=L.base+st.ex*L.idx*6.2);
+ if(!st.free){const a=.75+st.t*.05,r=mob?560:450;cam.position.set(Math.cos(a)*r,mob?250:200,Math.sin(a)*r+10);cam.lookAt(0,mob?45:34,10)}else ctr.update();
+ R.render(S,cam);raf=st.on?requestAnimationFrame(frame):0}
+window.M3={show(on){if(on===st.on)return;st.on=on;if(on){st.build=performance.now()/1000;st.ex=0;st.t=0;last=performance.now();if(!raf)raf=requestAnimationFrame(frame)}},select(k){st.sel=k;applySel()},free(on){st.free=on;ctr.enabled=on;if(on){ctr.target.set(0,30,10)}}};
+applySel();
+addEventListener('resize',()=>{cam.aspect=innerWidth/innerHeight;fo();R.setSize(innerWidth,innerHeight)});
+if(document.getElementById('cv').classList.contains('on'))M3.show(true);
+}
+</script>
+
+</body>
+</html>
